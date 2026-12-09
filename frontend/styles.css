@@ -1,7 +1,8 @@
 
-/* BeaconIQ - Main Styles */
+/* website main styling file  */
 
-* {
+
+* { 
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -75,7 +76,7 @@ main {
 }
 
 .feature-card h3 {
-    color: #282064;
+    color: #28205e;
     margin-bottom: 10px;
     font-size: 20px;
 }
