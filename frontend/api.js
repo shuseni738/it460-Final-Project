@@ -1,4 +1,4 @@
-const API_BASE_URL = ""; // Paste deployed HTTP API invoke URL, without trailing slash.
+const API_BASE_URL = "https://0lr6w66jj0.execute-api.us-east-1.amazonaws.com"; // Paste deployed HTTP API invoke URL, without trailing slash.
 async function apiRequest(endpoint, options = {}) {
   if (!API_BASE_URL) throw new Error('BeaconIQ API has not been connected yet.');
   const response = await fetch(API_BASE_URL + endpoint, {...options, headers:{'Content-Type':'application/json', ...options.headers}});
