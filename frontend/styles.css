@@ -21,14 +21,10 @@ a {
     color: inherit;
 }
 
-/* Dashboard */
-
 .dashboard {
     display: flex;
     min-height: 100vh;
 }
-
-/* Sidebar */
 
 .sidebar {
     width: 240px;
@@ -77,19 +73,24 @@ a {
     gap: 10px;
 }
 
-.sidebar nav a {
+.sidebar nav button {
     display: flex;
     align-items: center;
     gap: 14px;
     padding: 13px 15px;
+    border: 0;
     border-radius: 8px;
+    background: transparent;
     color: #DCE8EF;
+    font: inherit;
     font-size: 13px;
+    text-align: left;
+    cursor: pointer;
     transition: 0.2s;
 }
 
-.sidebar nav a:hover,
-.sidebar nav a.active {
+.sidebar nav button:hover,
+.sidebar nav button.active {
     background: #0077A8;
     color: white;
 }
@@ -113,14 +114,10 @@ a {
     margin-bottom: 10px;
 }
 
-/* Main Content */
-
 .main-content {
     flex: 1;
     min-width: 0;
 }
-
-/* Top Navigation */
 
 .topbar {
     background: white;
@@ -169,15 +166,11 @@ a {
     justify-content: center;
 }
 
-/* Centered Main Layout */
-
 main {
     width: 90%;
     max-width: 1050px;
     margin: 55px auto;
 }
-
-/* Welcome Section */
 
 .welcome {
     background: linear-gradient(135deg, #003B5C, #0077A8);
@@ -234,9 +227,12 @@ main {
     background: white;
     color: #003B5C;
     padding: 13px 23px;
+    border: 0;
     border-radius: 6px;
+    font: inherit;
     font-size: 13px;
     font-weight: 700;
+    cursor: pointer;
     transition: 0.2s;
 }
 
@@ -244,8 +240,6 @@ main {
     background: #FFDE42;
     transform: translateY(-2px);
 }
-
-/* Section Heading */
 
 .section-heading {
     text-align: center;
@@ -272,8 +266,6 @@ main {
     font-size: 13px;
 }
 
-/* Feature Cards */
-
 .features {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -297,8 +289,6 @@ main {
     box-shadow: 0 10px 25px rgba(0,59,92,0.08);
     border-color: #78AFE9;
 }
-
-/* Card Icons */
 
 .card-icon {
     width: 55px;
@@ -359,16 +349,18 @@ main {
     gap: 10px;
     align-items: center;
     color: #0077A8;
+    border: 0;
+    background: transparent;
+    font: inherit;
     font-size: 12px;
     font-weight: 700;
     margin-top: auto;
+    cursor: pointer;
 }
 
 .card-link:hover {
     color: #003B5C;
 }
-
-/* Bottom Banner */
 
 .bottom-banner {
     background: #E5F1FA;
@@ -398,7 +390,90 @@ main {
     color: #0077A8;
 }
 
-/* Footer */
+.app-page {
+    background: white;
+    border: 1px solid #E5E9ED;
+    border-radius: 14px;
+    padding: 35px;
+}
+
+.app-page h2 {
+    color: #003B5C;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.app-page h3 {
+    color: #003B5C;
+    margin: 20px 0 10px;
+}
+
+.app-page form {
+    display: grid;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.app-page label {
+    display: grid;
+    gap: 4px;
+    color: #132245;
+}
+
+.app-page input,
+.app-page textarea,
+.app-page select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #C5D2DA;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.app-page textarea {
+    min-height: 100px;
+}
+
+.app-page button {
+    width: fit-content;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #003B5C;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.app-page button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+.app-page pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font: inherit;
+    background: #F2F3F4;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+
+.app-page .record {
+    border: 1px solid #E5E9ED;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+#status {
+    margin-top: 15px;
+}
+
+[hidden] {
+    display: none !important;
+}
 
 footer {
     text-align: center;
@@ -409,10 +484,7 @@ footer {
     background: white;
 }
 
-/* Responsive Design */
-
 @media (max-width: 900px) {
-
     .sidebar {
         width: 200px;
     }
@@ -423,7 +495,6 @@ footer {
 }
 
 @media (max-width: 700px) {
-
     .dashboard {
         flex-direction: column;
     }
@@ -448,13 +519,13 @@ footer {
         gap: 5px;
     }
 
-    .sidebar nav a {
+    .sidebar nav button {
         white-space: nowrap;
         font-size: 11px;
         padding: 10px;
     }
 
-    .sidebar nav a i {
+    .sidebar nav button i {
         display: none;
     }
 
@@ -489,5 +560,9 @@ footer {
 
     .bottom-banner {
         flex-direction: column;
+    }
+
+    .app-page {
+        padding: 22px;
     }
 }
