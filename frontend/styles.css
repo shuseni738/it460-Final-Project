@@ -1075,3 +1075,38 @@ footer {
     text-align: center;
     margin: 0;
 }
+/* PERSONALIZED STUDENT DASHBOARD */
+
+/* Styles the student's welcome message */
+
+#studentWelcome {
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* Displays the student's academic information */
+
+#studentDetails {
+    font-size: 15px;
+    color: #D5E7EF;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* Styles the student's profile initial */
+
+#profileButton {
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Hides empty profile information */
+
+#studentWelcome:empty,
+#studentDetails:empty {
+    display: none;
+}

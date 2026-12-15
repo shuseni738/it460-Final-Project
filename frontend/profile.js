@@ -101,3 +101,66 @@ profileForm.addEventListener('submit', function (event) {
 // Load the profile whenever the website opens
 
 loadProfile();
+// PERSONALIZED STUDENT DASHBOARD
+// Updates the dashboard using the student's saved profile.
+
+function updateDashboard() {
+
+    const savedProfile = localStorage.getItem('beaconProfile');
+
+    // Keep the original dashboard if no profile has been saved.
+
+    if (!savedProfile) {
+        return;
+    }
+
+    const profile = JSON.parse(savedProfile);
+
+    // Get the student's first name.
+
+    const firstName = profile.name.trim().split(' ')[0];
+
+    const name = firstName.charAt(0).toUpperCase()
+        + firstName.slice(1);
+
+    // Update the dashboard title with the student's name.
+
+    document.getElementById('dashboardTitle').textContent =
+        name ? name + "'s Dashboard" : 'My Dashboard';
+
+    // Display a personalized welcome message.
+
+    document.getElementById('studentWelcome').textContent =
+        name ? 'Welcome back, ' + name + '!' : '';
+
+    // Display the student's academic information.
+
+    document.getElementById('studentDetails').textContent =
+        [
+            profile.university,
+            profile.major,
+            profile.graduation
+                ? 'Class of ' + profile.graduation : ''
+        ].filter(Boolean).join(' | ');
+
+    // Replace the profile icon with the student's first initial.
+
+    if (name) {
+        document.getElementById('profileButton').textContent =
+            name.charAt(0);
+    }
+}
+
+// Update the dashboard whenever the student saves their profile.
+
+profileForm.addEventListener('submit', function (event) {
+
+    event.preventDefault();
+
+    updateDashboard();
+
+});
+
+// Keep the personalized dashboard after refreshing the website.
+
+updateDashboard();
