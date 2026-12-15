@@ -21,6 +21,8 @@ a {
     color: inherit;
 }
 
+/* Dashboard Layout */
+
 .dashboard {
     display: flex;
     min-height: 100vh;
@@ -70,14 +72,14 @@ a {
 .sidebar nav {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
 }
 
 .sidebar nav button {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 13px 15px;
+    padding: 14px 15px;
     border: 0;
     border-radius: 8px;
     background: transparent;
@@ -102,7 +104,7 @@ a {
 .sidebar-message {
     background: rgba(255,255,255,0.10);
     border-radius: 10px;
-    padding: 18px;
+    padding: 20px;
     color: #DCE8EF;
     font-size: 12px;
     text-align: center;
@@ -113,6 +115,8 @@ a {
     font-size: 20px;
     margin-bottom: 10px;
 }
+
+/* Top Navigation */
 
 .main-content {
     flex: 1;
@@ -166,10 +170,12 @@ a {
     justify-content: center;
 }
 
+/* Main Content */
+
 main {
     width: 90%;
     max-width: 1050px;
-    margin: 55px auto;
+    margin: 50px auto;
 }
 
 .welcome {
@@ -201,7 +207,6 @@ main {
 }
 
 .welcome h1 {
-    font-family: 'DM Sans', sans-serif;
     font-size: 42px;
     font-weight: 800;
     letter-spacing: -1.5px;
@@ -241,6 +246,8 @@ main {
     transform: translateY(-2px);
 }
 
+/* Section Headings */
+
 .section-heading {
     text-align: center;
     margin-bottom: 35px;
@@ -257,7 +264,7 @@ main {
     font-size: 28px;
     font-weight: 700;
     letter-spacing: -0.7px;
-    margin: 7px 0;
+    margin: 10px 0;
     color: #003B5C;
 }
 
@@ -266,10 +273,12 @@ main {
     font-size: 13px;
 }
 
+/* Feature Cards */
+
 .features {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+    gap: 28px;
 }
 
 .feature-card {
@@ -334,7 +343,6 @@ main {
     font-size: 19px;
     font-weight: 700;
     margin-bottom: 12px;
-    letter-spacing: -0.4px;
 }
 
 .feature-card > p:not(.card-category) {
@@ -362,6 +370,8 @@ main {
     color: #003B5C;
 }
 
+/* Bottom Banner */
+
 .bottom-banner {
     background: #E5F1FA;
     border-radius: 12px;
@@ -371,7 +381,7 @@ main {
     justify-content: center;
     align-items: center;
     text-align: center;
-    gap: 15px;
+    gap: 18px;
 }
 
 .bottom-banner h3 {
@@ -390,59 +400,78 @@ main {
     color: #0077A8;
 }
 
+/* Application Pages */
+
 .app-page {
     background: white;
     border: 1px solid #E5E9ED;
     border-radius: 14px;
-    padding: 35px;
+    padding: 40px;
 }
 
 .app-page h2 {
     color: #003B5C;
     font-size: 25px;
-    margin-bottom: 18px;
+    margin-bottom: 22px;
 }
 
 .app-page h3 {
     color: #003B5C;
-    margin: 20px 0 10px;
+    margin: 25px 0 15px;
 }
+
+/* Forms and Input Fields */
 
 .app-page form {
     display: grid;
-    gap: 12px;
-    margin: 16px 0;
+    gap: 20px;
+    margin: 25px 0 35px;
+    padding: 25px;
+    background: #F7F9FA;
+    border: 1px solid #E5E9ED;
+    border-radius: 12px;
 }
 
 .app-page label {
     display: grid;
-    gap: 4px;
+    gap: 8px;
     color: #132245;
+    font-weight: 600;
 }
 
 .app-page input,
 .app-page textarea,
 .app-page select {
     width: 100%;
-    padding: 10px;
+    min-height: 46px;
+    padding: 12px 14px;
     border: 1px solid #C5D2DA;
     border-radius: 8px;
     font: inherit;
+    background: white;
 }
 
 .app-page textarea {
-    min-height: 100px;
+    min-height: 120px;
+    resize: vertical;
 }
+
+/* Buttons */
 
 .app-page button {
     width: fit-content;
-    padding: 10px 16px;
+    padding: 12px 20px;
     border: 0;
     border-radius: 8px;
     background: #003B5C;
     color: white;
     font: inherit;
     cursor: pointer;
+    transition: 0.2s;
+}
+
+.app-page button:hover:not(:disabled) {
+    background: #0077A8;
 }
 
 .app-page button:disabled {
@@ -450,30 +479,79 @@ main {
     cursor: wait;
 }
 
+/* Assignment and Internship Lists */
+
+#assignments .list-heading,
+#internships .list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 35px 0 20px;
+}
+
+#assignments .list-heading h3,
+#internships .list-heading h3 {
+    margin: 0;
+}
+
+#assignmentList,
+#jobList,
+#savedList {
+    display: grid;
+    gap: 20px;
+    margin: 20px 0 30px;
+}
+
+.app-page .record {
+    border: 1px solid #E5E9ED;
+    padding: 24px;
+    border-radius: 12px;
+    margin: 0;
+    line-height: 1.8;
+    background: #FFFFFF;
+}
+
+.app-page .record h3 {
+    margin: 0 0 12px;
+}
+
+.app-page .record p {
+    margin-bottom: 12px;
+}
+
+.app-page .record button {
+    margin: 8px 8px 0 0;
+}
+
+#internships .provider-note {
+    margin: 20px 0 30px;
+    color: #647987;
+    font-size: 12px;
+}
+
+/* Code and Status Areas */
+
 .app-page pre {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
     font: inherit;
     background: #F2F3F4;
-    padding: 15px;
+    padding: 18px;
     border-radius: 8px;
-    margin: 12px 0;
-}
-
-.app-page .record {
-    border: 1px solid #E5E9ED;
-    padding: 15px;
-    border-radius: 10px;
-    margin: 10px 0;
+    margin: 18px 0;
 }
 
 #status {
-    margin-top: 15px;
+    margin-top: 20px;
 }
 
 [hidden] {
     display: none !important;
 }
+
+/* Footer */
 
 footer {
     text-align: center;
@@ -483,6 +561,8 @@ footer {
     border-top: 1px solid #E5E9ED;
     background: white;
 }
+
+/* Responsive Layout */
 
 @media (max-width: 900px) {
     .sidebar {
@@ -565,4 +645,262 @@ footer {
     .app-page {
         padding: 22px;
     }
+
+    .app-page form {
+        padding: 18px;
+        gap: 16px;
+    }
+
+    .app-page .record {
+        padding: 18px;
+    }
+
+    #assignments .list-heading,
+    #internships .list-heading {
+        align-items: flex-start;
+    }
+}
+/* Internship Listing Spacing */
+#jobList .record {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 25px;
+}
+
+#jobList .record h3 {
+    margin: 0;
+}
+
+#jobList .record p {
+    margin: 0;
+}
+
+#jobList .record a,
+#jobList .record button {
+    display: inline-flex;
+    align-items: center;
+    margin: 5px 12px 5px 0;
+}
+
+#jobList .record button {
+    padding: 12px 20px;
+}
+
+/* Assignment Calendar */
+
+.calendar-toggle {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.calendar-toggle button,
+.calendar-navigation button {
+    padding: 11px 18px;
+    border: 1px solid #C5D2DA;
+    border-radius: 8px;
+    background: #F2F3F4;
+    color: #003B5C;
+    cursor: pointer;
+}
+
+.calendar-toggle button:hover,
+.calendar-navigation button:hover {
+    background: #003B5C;
+    color: white;
+}
+
+.calendar-panel {
+    padding: 25px;
+    margin: 20px 0;
+    background: #F7F9FA;
+    border: 1px solid #E5E9ED;
+    border-radius: 12px;
+}
+
+.calendar-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.calendar-weekdays {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.calendar-day {
+    min-height: 75px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    border: 1px solid #E5E9ED;
+    border-radius: 8px;
+    background: white;
+    color: #132245;
+    cursor: pointer;
+}
+
+.calendar-day:hover,
+.calendar-day.selected {
+    border: 2px solid #0077A8;
+    background: #E5F1FA;
+}
+
+.calendar-day.has-completed {
+    border-bottom: 4px solid #637C35;
+}
+
+.calendar-day.has-overdue {
+    border-bottom: 4px solid #D97757;
+}
+
+.calendar-day small {
+    font-size: 10px;
+    color: #0077A8;
+}
+
+.calendar-day.empty {
+    background: transparent;
+    border: 0;
+}
+
+.calendar-details {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #E5E9ED;
+}
+
+.calendar-assignment {
+    padding: 15px;
+    margin: 12px 0;
+    background: white;
+    border: 1px solid #E5E9ED;
+    border-radius: 8px;
+}
+
+.calendar-assignment p {
+    margin-top: 5px;
+    color: #647987;
+}
+
+@media (max-width: 600px) {
+    .calendar-panel { padding: 12px; }
+    .calendar-grid, .calendar-weekdays { gap: 4px; }
+    .calendar-day { min-height: 55px; padding: 5px; }
+    .calendar-day small { font-size: 8px; }
+}
+/* Calendar layout and spacing */
+
+.calendar-panel {
+    width: 100%;
+    padding: 25px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+
+/* Previous and next month navigation */
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Weekday headings */
+
+.calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 12px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Calendar grid */
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+}
+
+/* Individual calendar dates */
+
+.calendar-grid button {
+    width: 100%;
+    min-width: 0;
+    height: 110px;
+    padding: 10px 4px;
+    margin: 0;
+    box-sizing: border-box;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+    overflow: hidden;
+}
+
+/* Assignment text inside each date */
+
+.calendar-grid button span,
+.calendar-grid button small {
+    display: block;
+    max-width: 100%;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Selected date */
+
+.calendar-grid button.selected {
+    background-color: #E3F2F8;
+    color: #003B55;
+    border: 2px solid #007C9D;
+}
+
+/* Assignment details below the calendar */
+
+.calendar-details {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+/* Calendar and list view buttons */
+
+.calendar-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+    margin-bottom: 25px;
 }
