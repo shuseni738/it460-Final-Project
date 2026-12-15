@@ -7,6 +7,8 @@ from datetime import date
 db=boto3.resource('dynamodb').Table(os.environ['TABLE_NAME'])
 ai=boto3.client('bedrock-runtime')
 
+
+
 def response(data,status=200):
     return {'statusCode':status,'headers':{'Content-Type':'application/json'},'body':json.dumps(data,default=lambda x: float(x) if isinstance(x,Decimal) else str(x))}
 
