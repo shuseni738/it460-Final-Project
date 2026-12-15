@@ -4,50 +4,262 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>BeaconIQ | Student Productivity Hub</title>
+
     <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>BeaconIQ</h1>
-        <p>Plan your future. Master your present.</p>
-    </header>
+    <div class="dashboard">
 
-    <main>
-        <section class="welcome">
-            <h2>Welcome to BeaconIQ</h2>
-            <p>Your academic and career productivity hub.</p>
-        </section>
+        <!-- Sidebar -->
 
-        <section class="features">
-            <div class="feature-card">
-                <h3>Assignment Manager</h3>
-                <p>Organize assignments, deadlines, and coursework.</p>
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h2>Beacon<span>IQ</span></h2>
             </div>
 
-            <div class="feature-card">
-                <h3>Flashcard Studio</h3>
-                <p>Create flashcards and practice your study material.</p>
+            <p class="nav-label">MENU</p>
+
+            <nav>
+                <a href="#dashboard" class="active">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+
+                <a href="#assignments">
+                    <i class="fa-solid fa-book-open"></i>
+                    Assignments
+                </a>
+
+                <a href="#flashcards">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Flashcards
+                </a>
+
+                <a href="#internships">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Internships
+                </a>
+
+                <a href="#beacon-ai">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Beacon AI
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-message">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <p>Small steps today lead to big achievements tomorrow.</p>
+                </div>
             </div>
 
-            <div class="feature-card">
-                <h3>Internship Finder</h3>
-                <p>Discover internships and track applications.</p>
-            </div>
+        </aside>
 
-            <div class="feature-card">
-                <h3>Beacon AI</h3>
-                <p>Get help creating study plans and learning materials.</p>
-            </div>
-        </section>
-    </main>
 
-    <footer>
-        <p>BeaconIQ © 2026</p>
-    </footer>
+        <!-- Main Dashboard -->
+
+        <div class="main-content" id="dashboard">
+
+            <!-- Top Navigation -->
+
+            <header class="topbar">
+
+                <div>
+                    <p class="top-label">STUDENT WORKSPACE</p>
+                    <h3>My Dashboard</h3>
+                </div>
+
+                <div class="top-right">
+                    <span class="semester">Academic Hub</span>
+                    <div class="profile-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <main>
+
+                <!-- Welcome Section -->
+
+                <section class="welcome">
+
+                    <div class="welcome-text">
+                        <p class="welcome-label">YOUR PERSONAL STUDENT HUB</p>
+
+                        <h1>Plan your future.<br>
+                        <span>Master your present.</span></h1>
+
+                        <p class="welcome-description">
+                            Stay organized, reach your academic goals,
+                            and take the next step toward your future.
+                        </p>
+
+                        <a href="#features" class="welcome-button">
+                            Explore Your Workspace
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="welcome-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div class="circle circle-one"></div>
+                        <div class="circle circle-two"></div>
+                    </div>
+
+                </section>
+
+
+                <!-- Section Heading -->
+
+                <section class="section-heading" id="features">
+
+                    <div>
+                        <p class="section-label">GET THINGS DONE</p>
+                        <h2>Your Productivity Tools</h2>
+                        <p>Everything you need to stay on track.</p>
+                    </div>
+
+                </section>
+
+
+                <!-- Feature Cards -->
+
+                <section class="features">
+
+                    <div class="feature-card" id="assignments">
+
+                        <div class="card-icon blue">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <p class="card-category">ACADEMICS</p>
+
+                        <h3>Assignment Manager</h3>
+
+                        <p>
+                            Keep track of coursework, organize deadlines,
+                            and stay ahead of your assignments.
+                        </p>
+
+                        <a href="#assignments" class="card-link">
+                            Get organized
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <div class="feature-card" id="flashcards">
+
+                        <div class="card-icon orange">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+
+                        <p class="card-category">STUDY TOOLS</p>
+
+                        <h3>Flashcard Studio</h3>
+
+                        <p>
+                            Create personalized flashcards and
+                            strengthen your understanding of course material.
+                        </p>
+
+                        <a href="#flashcards" class="card-link">
+                            Start studying
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <div class="feature-card" id="internships">
+
+                        <div class="card-icon green">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <p class="card-category">CAREER DEVELOPMENT</p>
+
+                        <h3>Internship Finder</h3>
+
+                        <p>
+                            Explore career opportunities, discover internships,
+                            and keep track of your applications.
+                        </p>
+
+                        <a href="#internships" class="card-link">
+                            Explore opportunities
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <div class="feature-card" id="beacon-ai">
+
+                        <div class="card-icon purple">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+
+                        <p class="card-category">ARTIFICIAL INTELLIGENCE</p>
+
+                        <h3>Beacon AI</h3>
+
+                        <p>
+                            Generate study plans, organize your notes,
+                            and get help with learning materials.
+                        </p>
+
+                        <a href="#beacon-ai" class="card-link">
+                            Meet Beacon AI
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Bottom Message -->
+
+                <section class="bottom-banner">
+
+                    <div>
+                        <h3>Your goals are within reach.</h3>
+                        <p>Make today count. Your future starts here.</p>
+                    </div>
+
+                    <i class="fa-solid fa-star"></i>
+
+                </section>
+
+            </main>
+
+
+            <footer>
+                <p>BeaconIQ © 2026 | Your Academic & Career Productivity Hub</p>
+            </footer>
+
+        </div>
+
+    </div>
 
     <script src="api.js"></script>
+
 </body>
 </html>
