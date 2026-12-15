@@ -904,3 +904,174 @@ footer {
     margin-top: 25px;
     margin-bottom: 25px;
 }
+/* Topbar interactive buttons */
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-right .semester {
+    background: #E7F1F6;
+    color: #003B55;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 22px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.semester i {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.top-right .profile-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #003B55;
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.top-right .semester:hover {
+    background: #D5E7EF;
+}
+
+.top-right .profile-icon:hover {
+    background: #007C9D;
+}
+
+
+/* Dropdown containers */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 15px);
+    right: 0;
+    width: 260px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #E5E9ED;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.dropdown-menu[hidden] {
+    display: none !important;
+}
+
+.dropdown-menu h4 {
+    color: #003B55;
+    font-size: 16px;
+    margin: 0 0 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #E5E9ED;
+}
+
+
+/* Academic hub navigation buttons */
+
+.dropdown-menu > button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 8px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #003B55;
+    font-family: inherit;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.dropdown-menu > button:hover {
+    background: #E7F1F6;
+}
+
+.dropdown-menu > button i {
+    width: 20px;
+    color: #007C9D;
+}
+
+
+/* Student profile dropdown */
+
+.profile-menu {
+    width: 320px;
+}
+
+.profile-menu form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-menu label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #003B55;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.profile-menu input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C5D2DA;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.profile-menu input:focus {
+    outline: 2px solid #007C9D;
+    border-color: transparent;
+}
+
+
+/* Save profile button */
+
+.save-profile {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #003B55;
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.save-profile:hover {
+    background: #007C9D;
+}
+
+#profileStatus {
+    color: #27834B;
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+}

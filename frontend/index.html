@@ -4,163 +4,561 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BeaconIQ | Student Productivity Hub</title>
+
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
+
     <div class="dashboard">
+
+        <!-- Sidebar -->
+
         <aside class="sidebar">
+
             <div class="logo">
                 <i class="fa-solid fa-graduation-cap"></i>
                 <h2>Beacon<span>IQ</span></h2>
             </div>
+
             <p class="nav-label">MENU</p>
+
             <nav>
-                <button type="button" data-page="home" class="active"><i class="fa-solid fa-house"></i>Dashboard</button>
-                <button type="button" data-page="assignments"><i class="fa-solid fa-book-open"></i>Assignments</button>
-                <button type="button" data-page="flashcards"><i class="fa-solid fa-layer-group"></i>Flashcards</button>
-                <button type="button" data-page="internships"><i class="fa-solid fa-briefcase"></i>Internships</button>
-                <button type="button" data-page="ai"><i class="fa-solid fa-wand-magic-sparkles"></i>Beacon AI</button>
+                <button type="button" data-page="home" class="active">
+                    <i class="fa-solid fa-house"></i>Dashboard
+                </button>
+
+                <button type="button" data-page="assignments">
+                    <i class="fa-solid fa-book-open"></i>Assignments
+                </button>
+
+                <button type="button" data-page="flashcards">
+                    <i class="fa-solid fa-layer-group"></i>Flashcards
+                </button>
+
+                <button type="button" data-page="internships">
+                    <i class="fa-solid fa-briefcase"></i>Internships
+                </button>
+
+                <button type="button" data-page="ai">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>Beacon AI
+                </button>
             </nav>
+
             <div class="sidebar-bottom">
                 <div class="sidebar-message">
                     <i class="fa-solid fa-lightbulb"></i>
                     <p>Small steps today lead to big achievements tomorrow.</p>
                 </div>
             </div>
+
         </aside>
 
+
         <div class="main-content">
+
+            <!-- Top Navigation Bar -->
+
             <header class="topbar">
+
                 <div>
                     <p class="top-label">STUDENT WORKSPACE</p>
                     <h3>My Dashboard</h3>
                 </div>
+
                 <div class="top-right">
-                    <span class="semester">Academic Hub</span>
-                    <div class="profile-icon"><i class="fa-solid fa-user"></i></div>
+
+                    <!-- Academic Hub Dropdown -->
+
+                    <div class="dropdown">
+
+                        <button type="button" class="semester" id="hubButton">
+                            Academic Hub
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+
+                        <div class="dropdown-menu" id="hubMenu" hidden>
+
+                            <h4>Academic Workspace</h4>
+
+                            <button type="button" data-page="home">
+                                <i class="fa-solid fa-house"></i>
+                                Dashboard
+                            </button>
+
+                            <button type="button" data-page="assignments">
+                                <i class="fa-solid fa-book-open"></i>
+                                Assignments
+                            </button>
+
+                            <button type="button" data-page="flashcards">
+                                <i class="fa-solid fa-layer-group"></i>
+                                Flashcards
+                            </button>
+
+                            <button type="button" data-page="internships">
+                                <i class="fa-solid fa-briefcase"></i>
+                                Internships
+                            </button>
+
+                            <button type="button" data-page="ai">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                Beacon AI
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Student Profile Dropdown -->
+
+                    <div class="dropdown">
+
+                        <button type="button" class="profile-icon"
+                                id="profileButton"
+                                aria-label="Student profile">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </button>
+
+                        <div class="dropdown-menu profile-menu"
+                             id="profileMenu" hidden>
+
+                            <h4>My Student Profile</h4>
+
+                            <form id="profileForm">
+
+                                <label>
+                                    Full Name
+                                    <input type="text"
+                                           id="studentName"
+                                           placeholder="Enter your name">
+                                </label>
+
+                                <label>
+                                    University
+                                    <input type="text"
+                                           id="studentUniversity"
+                                           placeholder="Enter your university">
+                                </label>
+
+                                <label>
+                                    Major
+                                    <input type="text"
+                                           id="studentMajor"
+                                           placeholder="Enter your major">
+                                </label>
+
+                                <label>
+                                    Graduation Year
+                                    <input type="number"
+                                           id="studentGraduation"
+                                           placeholder="2027">
+                                </label>
+
+                                <button type="submit" class="save-profile">
+                                    Save Profile
+                                </button>
+
+                                <p id="profileStatus" role="status"></p>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
                 </div>
+
             </header>
 
+
             <main>
+
+                <!-- Home Dashboard -->
+
                 <section id="home" class="page">
+
                     <section class="welcome">
+
                         <div class="welcome-text">
-                            <p class="welcome-label">YOUR PERSONAL STUDENT HUB</p>
-                            <h1>Plan your future.<br><span>Master your present.</span></h1>
-                            <p class="welcome-description">Stay organized, reach your academic goals, and take the next step toward your future.</p>
-                            <button type="button" class="welcome-button" data-page="assignments">Explore Your Workspace <i class="fa-solid fa-arrow-right"></i></button>
+
+                            <p class="welcome-label">
+                                YOUR PERSONAL STUDENT HUB
+                            </p>
+
+                            <h1>
+                                Plan your future.<br>
+                                <span>Master your present.</span>
+                            </h1>
+
+                            <p class="welcome-description">
+                                Stay organized, reach your academic goals,
+                                and take the next step toward your future.
+                            </p>
+
+                            <button type="button"
+                                    class="welcome-button"
+                                    data-page="assignments">
+
+                                Explore Your Workspace
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
                         </div>
+
                         <div class="welcome-icon">
                             <i class="fa-solid fa-graduation-cap"></i>
                             <div class="circle circle-one"></div>
                             <div class="circle circle-two"></div>
                         </div>
+
                     </section>
+
+
+                    <!-- Productivity Tools -->
+
                     <section class="section-heading">
+
                         <div>
                             <p class="section-label">GET THINGS DONE</p>
                             <h2>Your Productivity Tools</h2>
                             <p>Everything you need to stay on track.</p>
                         </div>
+
                     </section>
+
+
                     <section class="features">
+
+                        <!-- Assignment Manager Card -->
+
                         <article class="feature-card">
-                            <div class="card-icon blue"><i class="fa-solid fa-book-open"></i></div>
+
+                            <div class="card-icon blue">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
                             <p class="card-category">ACADEMICS</p>
+
                             <h3>Assignment Manager</h3>
-                            <p>Keep track of coursework, organize deadlines, and stay ahead of your assignments.</p>
-                            <button type="button" class="card-link" data-page="assignments">Get organized <i class="fa-solid fa-arrow-right"></i></button>
+
+                            <p>
+                                Keep track of coursework, organize deadlines,
+                                and stay ahead of your assignments.
+                            </p>
+
+                            <button type="button"
+                                    class="card-link"
+                                    data-page="assignments">
+
+                                Get organized
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
                         </article>
+
+
+                        <!-- Flashcard Studio Card -->
+
                         <article class="feature-card">
-                            <div class="card-icon orange"><i class="fa-solid fa-layer-group"></i></div>
+
+                            <div class="card-icon orange">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+
                             <p class="card-category">STUDY TOOLS</p>
+
                             <h3>Flashcard Studio</h3>
-                            <p>Create personalized flashcards and strengthen your understanding of course material.</p>
-                            <button type="button" class="card-link" data-page="flashcards">Start studying <i class="fa-solid fa-arrow-right"></i></button>
+
+                            <p>
+                                Create personalized flashcards and strengthen
+                                your understanding of course material.
+                            </p>
+
+                            <button type="button"
+                                    class="card-link"
+                                    data-page="flashcards">
+
+                                Start studying
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
                         </article>
+
+
+                        <!-- Internship Finder Card -->
+
                         <article class="feature-card">
-                            <div class="card-icon green"><i class="fa-solid fa-briefcase"></i></div>
+
+                            <div class="card-icon green">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+
                             <p class="card-category">CAREER DEVELOPMENT</p>
+
                             <h3>Internship Finder</h3>
-                            <p>Explore career opportunities, discover internships, and keep track of your applications.</p>
-                            <button type="button" class="card-link" data-page="internships">Explore opportunities <i class="fa-solid fa-arrow-right"></i></button>
+
+                            <p>
+                                Explore career opportunities, discover
+                                internships, and keep track of your applications.
+                            </p>
+
+                            <button type="button"
+                                    class="card-link"
+                                    data-page="internships">
+
+                                Explore opportunities
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
                         </article>
+
+
+                        <!-- Beacon AI Card -->
+
                         <article class="feature-card">
-                            <div class="card-icon purple"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-                            <p class="card-category">ARTIFICIAL INTELLIGENCE</p>
+
+                            <div class="card-icon purple">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+
+                            <p class="card-category">
+                                ARTIFICIAL INTELLIGENCE
+                            </p>
+
                             <h3>Beacon AI</h3>
-                            <p>Generate study plans, organize your notes, and get help with learning materials.</p>
-                            <button type="button" class="card-link" data-page="ai">Meet Beacon AI <i class="fa-solid fa-arrow-right"></i></button>
+
+                            <p>
+                                Generate study plans, organize your notes,
+                                and get help with learning materials.
+                            </p>
+
+                            <button type="button"
+                                    class="card-link"
+                                    data-page="ai">
+
+                                Meet Beacon AI
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
                         </article>
+
                     </section>
+
+
+                    <!-- Bottom Banner -->
+
                     <section class="bottom-banner">
+
                         <div>
                             <h3>Your goals are within reach.</h3>
                             <p>Make today count. Your future starts here.</p>
                         </div>
+
                         <i class="fa-solid fa-star"></i>
+
                     </section>
+
                 </section>
 
+
+                <!-- Assignment Manager Page -->
+
                 <section id="assignments" hidden class="app-page">
+
                     <h2>Assignment Manager</h2>
+
                     <form id="assignmentForm">
-                        <label>Assignment<input name="title" required></label>
-                        <label>Course<input name="course" required></label>
-                        <label>Due date<input name="due" type="date" required></label>
+
+                        <label>
+                            Assignment
+                            <input name="title" required>
+                        </label>
+
+                        <label>
+                            Course
+                            <input name="course" required>
+                        </label>
+
+                        <label>
+                            Due date
+                            <input name="due" type="date" required>
+                        </label>
+
                         <button>Add assignment</button>
+
                     </form>
-                    <button id="refreshAssignments" type="button">Refresh</button>
+
+                    <button id="refreshAssignments" type="button">
+                        Refresh
+                    </button>
+
                     <div id="assignmentList"></div>
+
                 </section>
+
+
+                <!-- Flashcard Studio Page -->
+
                 <section id="flashcards" hidden class="app-page">
+
                     <h2>Flashcard Studio</h2>
+
                     <form id="flashForm">
-                        <label>Question<input name="question" required></label>
-                        <label>Answer<textarea name="answer" required></textarea></label>
+
+                        <label>
+                            Question
+                            <input name="question" required>
+                        </label>
+
+                        <label>
+                            Answer
+                            <textarea name="answer" required></textarea>
+                        </label>
+
                         <button>Create flashcard</button>
+
                     </form>
+
                     <div id="flashList"></div>
+
                     <form id="generateForm">
-                        <label>Study notes<textarea name="notes" required></textarea></label>
+
+                        <label>
+                            Study notes
+                            <textarea name="notes" required></textarea>
+                        </label>
+
                         <button>Generate flashcards with AI</button>
+
                     </form>
+
                     <pre id="flashOutput"></pre>
+
                 </section>
+
+
+                <!-- Internship Finder Page -->
+
                 <section id="internships" hidden class="app-page">
+
                     <h2>Internship Finder</h2>
+
                     <form id="jobForm">
-                        <label>Keyword<input name="keyword" value="Cybersecurity" required></label>
-                        <label>Location<input name="location" value="Boston" required></label>
+
+                        <label>
+                            Keyword
+                            <input name="keyword"
+                                   value="Cybersecurity" required>
+                        </label>
+
+                        <label>
+                            Location
+                            <input name="location"
+                                   value="Boston" required>
+                        </label>
+
                         <button>Search internships</button>
+
                     </form>
+
                     <p>Listings provided by Adzuna.</p>
+
                     <div id="jobList"></div>
+
                     <h3>Saved internships</h3>
-                    <button id="refreshJobs" type="button">Refresh saved</button>
+
+                    <button id="refreshJobs" type="button">
+                        Refresh saved
+                    </button>
+
                     <div id="savedList"></div>
+
                 </section>
+
+
+                <!-- Beacon AI Page -->
+
                 <section id="ai" hidden class="app-page">
+
                     <h2>Beacon AI</h2>
+
                     <form id="aiForm">
-                        <label>What do you need help with?<textarea name="prompt" required placeholder="I have two exams next week and can study two hours per day."></textarea></label>
-                        <label>Mode<select name="mode"><option value="study-plan">Study plan</option><option value="ai-assistant">AI assistant</option></select></label>
+
+                        <label>
+                            What do you need help with?
+
+                            <textarea name="prompt" required
+                                placeholder="I have two exams next week and can study two hours per day."></textarea>
+                        </label>
+
+                        <label>
+                            Mode
+
+                            <select name="mode">
+
+                                <option value="study-plan">
+                                    Study plan
+                                </option>
+
+                                <option value="ai-assistant">
+                                    AI assistant
+                                </option>
+
+                            </select>
+
+                        </label>
+
                         <button>Generate response</button>
+
                     </form>
+
                     <pre id="aiOutput"></pre>
+
                     <p>Review AI responses for accuracy.</p>
+
                 </section>
+
+
                 <p id="status" role="status" aria-live="polite"></p>
+
             </main>
-            <footer><p>BeaconIQ © 2026 | Your Academic &amp; Career Productivity Hub</p></footer>
+
+
+            <!-- Footer -->
+
+            <footer>
+
+                <p>
+                    BeaconIQ © 2026 |
+                    Your Academic &amp; Career Productivity Hub
+                </p>
+
+            </footer>
+
         </div>
+
     </div>
+
+
+    <!-- JavaScript Files -->
+
     <script src="api.js"></script>
     <script src="app.js"></script>
     <script src="calander.js"></script>
+    <script src="profile.js"></script>
+
 </body>
 </html>
